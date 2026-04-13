@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Twitter Knowledge Base</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Offline archive atlas</p>
+          <h1>Twitter Knowledge Base</h1>
+          <p class="hero-text" id="hero-text">
+            Loading archive analysis...
+          </p>
+          <div class="meta-pill-row" id="meta-pills"></div>
+        </div>
+        <div class="hero-panel">
+          <div class="summary-grid" id="summary-grid"></div>
+        </div>
+      </header>
+
+      <main class="content-grid">
+        <section class="panel panel-wide">
+          <div class="panel-head">
+            <div>
+              <p class="section-kicker">Topic Map</p>
+              <h2>Cluster Constellation</h2>
+            </div>
+            <div class="controls">
+              <label class="control">
+                <span>Search</span>
+                <input id="search-input" type="search" placeholder="Find ideas, names, topics" />
+              </label>
+              <label class="control">
+                <span>Cluster</span>
+                <select id="cluster-filter">
+                  <option value="all">All clusters</option>
+                </select>
+              </label>
+            </div>
+          </div>
+          <div class="viz-wrap">
+            <canvas id="topic-canvas" width="1080" height="620"></canvas>
+            <div id="canvas-tooltip" class="tooltip hidden"></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="section-kicker">Themes</p>
+              <h2>Cluster Notes</h2>
+            </div>
+          </div>
+          <div id="cluster-cards" class="cluster-cards"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="section-kicker">Timeline</p>
+              <h2>Saved Content Over Time</h2>
+            </div>
+          </div>
+          <div id="timeline" class="timeline"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="section-kicker">Domains</p>
+              <h2>Link Gravity</h2>
+            </div>
+          </div>
+          <div id="domain-list" class="domain-list"></div>
+        </section>
+
+        <section class="panel panel-wide">
+          <div class="panel-head">
+            <div>
+              <p class="section-kicker">Browser</p>
+              <h2>Saved Items</h2>
+            </div>
+            <p class="panel-note" id="item-count-note"></p>
+          </div>
+          <div id="item-list" class="item-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
+
